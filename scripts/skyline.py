@@ -3,7 +3,7 @@ from pathlib import Path
 
 USER = "amikofalvy"
 README = Path(__file__).resolve().parent.parent / "README.md"
-CELL, GAP, BASE_H, MAX_H = 1.0, 0.25, 1.0, 14.0
+CELL, GAP, BASE_H, MAX_H = 1.0, 0.25, 1.0, 40.0
 
 
 def calendar():
@@ -45,7 +45,7 @@ def stl(weeks):
                 continue
             weekday = int(datetime.date.fromisoformat(d["date"]).strftime("%w"))
             x0, y0 = GAP + wi * pitch, depth - (weekday + 1) * pitch
-            box(x0, y0, BASE_H, x0 + CELL, y0 + CELL, BASE_H + 0.3 + MAX_H * (d["contributionCount"] / peak) ** 0.55)
+            box(x0, y0, BASE_H, x0 + CELL, y0 + CELL, BASE_H + 0.5 + MAX_H * (d["contributionCount"] / peak) ** 0.5)
 
     lines = ["solid skyline"]
     for n, *vs in facets:
