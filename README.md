@@ -29,10 +29,7 @@ mindmap
 **On the side**
 
 - 🖥️ Contributing to [Frizz](https://github.com/colinhacks/frizz), an opinionated command center for coding agents.
-- 🧰 Publishing [Agent Skills](https://github.com/amikofalvy/skills) for Claude Code, Codex and Cursor: `npx skills add amikofalvy/skills`
-- 🏠 Tinkering with Home Assistant, from the [Matter add-device flow](https://github.com/home-assistant/frontend/pull/55987) to a [Mill food recycler integration](https://github.com/theOrakle/mill).
-- 🩹 Merged fixes upstream in Next.js, Zod, Fumadocs, Agent Client Protocol, Nango, Neon and GraphQL Yoga.
-- 🎙️ Previously worked on Rev AI's speech-to-text SDKs for Node, Python, Java and Go.
+- 🏠 Tinkering with Home Assistant, focusing on Matter+Thread and Automations
 
 **My last 12 months of commits, in 3D** (drag to spin)
 
